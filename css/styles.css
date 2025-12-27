@@ -1,0 +1,26 @@
+Body{  
+background-color: #00ffff;
+padding: 20px;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color: #2c3;
+    background-color: aqua;
+}
+
+.button{
+    margin-bottom: 20px;
+}
+button{
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: ponter;
+    background-color: #2c3;
+}
+p{
+    color: blue;
+    font-size: bold;
+    background-color: #2c3;
+}
